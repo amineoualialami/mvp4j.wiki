@@ -43,6 +43,6 @@
 						this.modelProperty = modelProperty;
 				}
 			}
-*The property Attribute of the annotation @Model goes directly linked the value of text field to the attribute of the model specified, in this case ModelProperty.
+* The property Attribute of the annotation @Model goes directly linked the value of text field to the attribute of the model specified, in this case ModelProperty.
 
-*If the attribute property does not refer to an object existing in the model class, a PropertyNotFoundException exception is thrown.
+* If the attribute property does not refer to an object existing in the model class, a PropertyNotFoundException exception is thrown.
