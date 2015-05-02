@@ -8,7 +8,7 @@ Before we start you must add the latest jar of mvp4j to your project :
 ## Define the entry point
 We must get the appController object using the factory AppControllerReflectFactory.getAppControllerInstance ()
 
-< public class Launch {
+public class Launch {
 
         public static void main(String[] args) {
 
@@ -26,4 +26,3 @@ We must get the appController object using the factory AppControllerReflectFacto
                 
 
       }
-> 
